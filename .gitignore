@@ -1,0 +1,18 @@
+# vscode
+**/.vscode/
+
+# Cangjie
+**/build/
+**/bin/
+**/module-resolve.json
+**/*.exe
+**/*.log
+**/*.dll
+**/*.cjo
+**/*.bchir
+**/*.bchir2
+.cjpm-history
+module-lock.json
+.cache
+.test-logs
+.cached

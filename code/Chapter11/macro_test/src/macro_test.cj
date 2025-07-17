@@ -1,4 +1,4 @@
-import loga.*
+import log.*
 import std.time.*
 
 main() {

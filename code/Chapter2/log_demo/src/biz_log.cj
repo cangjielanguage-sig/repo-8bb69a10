@@ -2,7 +2,7 @@ import std.time.*
 import std.collection.*
 import std.fs.*
 import std.io.*
-import std.os.posix.*
+import std.env.*
 
 main(): Unit {
     //模拟登录
@@ -128,10 +128,10 @@ public func log2File(
     let logContent = buildLogContent(funName, paramNameValueList, callTime, endTime, result)
 
     //日志文件名称，使用当前时间命名
-    let fileName = getcwd() + "/" + DateTime.now().toString("yyyyMMdd") + ".log"
+    let fileName = getWorkingDirectory().toString() + "/" + DateTime.now().format("yyyyMMdd") + ".log"
 
     //写入到日志文件
-    let sw = StringWriter(File(fileName, OpenOption.CreateOrAppend))
+    let sw = StringWriter(File(fileName, OpenMode.Append))
     sw.write(logContent)
     sw.flush()
 }

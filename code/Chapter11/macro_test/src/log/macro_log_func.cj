@@ -1,4 +1,4 @@
-macro package loga
+macro package log
 
 import std.ast.*
 

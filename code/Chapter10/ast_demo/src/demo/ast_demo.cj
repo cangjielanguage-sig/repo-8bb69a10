@@ -156,7 +156,7 @@ func isPublic(modifyList: Tokens) {
 //根据给定的源文件路径，获取该源文件代码表示的文件节点
 func getFileNode(codeFilePath: String) {
     //文件对象
-    let file: File = File(codeFilePath, OpenOption.Open(true, false))
+    let file: File = File(codeFilePath, OpenMode.Read)
 
     //按照字符串格式读取文件内容的对象
     let reader: StringReader<File> = StringReader(file)

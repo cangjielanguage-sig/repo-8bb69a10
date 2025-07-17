@@ -111,8 +111,8 @@ func buildLog2FileTokens(funcName: Token, funcParamList: ArrayList<FuncParam>) {
 
     //把StringBuilder的内容输出到当前目录下的日志文件中，日志文件名称为当前日期
     logTokens = logTokens + quote(
-        let fileName = getcwd() + "/" + DateTime.now().toString("yyyyMMdd") +".log"
-        let sw = StringWriter(File(fileName,OpenOption.CreateOrAppend))
+        let fileName = getWorkingDirectory().toString() + "/" + DateTime.now().format("yyyyMMdd") +".log"
+        let sw = StringWriter(File(fileName,OpenMode.Append))
         sw.write(sbLog)
         sw.flush()
     )

@@ -3,7 +3,7 @@ import std.time.*
 import std.collection.*
 import std.fs.*
 import std.io.*
-import std.os.posix.*
+import std.env.*
 
 main(): Unit {
     //模拟登录

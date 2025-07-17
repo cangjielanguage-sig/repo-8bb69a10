@@ -120,8 +120,8 @@ func checkOutputType(attrs: Tokens): OutPutType {
 //创建输出到文件的tokens
 func buildOutPutFileTokens(): Tokens {
     return quote(
-                let fileName = getcwd() + "/" + DateTime.now().toString($(LOGFILE_NAME_FORMAT)) +".log"
-                let sw = StringWriter(File(fileName,OpenOption.CreateOrAppend))
+                let fileName = getWorkingDirectory().toString() + "/" + DateTime.now().format($(LOGFILE_NAME_FORMAT)) +".log"
+                let sw = StringWriter(File(fileName,OpenMode.Append))
                 sw.write(macro_log_item_list)
                 sw.flush()
             )

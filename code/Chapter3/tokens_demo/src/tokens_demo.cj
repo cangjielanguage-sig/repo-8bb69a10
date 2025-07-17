@@ -34,9 +34,9 @@ main() {
 
     //创建Token数组列表，然后加入tokenLet、tokenC、tokenAssign
     let tokenArrayList = ArrayList<Token>()
-    tokenArrayList.append(tokenLet)
-    tokenArrayList.append(tokenC)
-    tokenArrayList.append(tokenAssign)
+    tokenArrayList.add(tokenLet)
+    tokenArrayList.add(tokenC)
+    tokenArrayList.add(tokenAssign)
 
     //使用Token数组列表创建tokensDef
     let tokensDef = Tokens(tokenArrayList)

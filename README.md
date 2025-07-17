@@ -3,7 +3,7 @@
 #### 项目说明
 <img alt="" src="./images/book.png" style="display: inline-block;"/>
 清华大学出版社《仓颉语言元编程》附书示例代码  
-当前示例代码已全面适配仓颉0.55.3版本  
+当前示例代码已全面适配仓颉语言1.0.0正式版本  
 
 #### 适配记录
 [ChangeLog](./ChangeLog.md)
